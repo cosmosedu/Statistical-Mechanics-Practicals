@@ -63,11 +63,9 @@ The experiments are implemented using Python in Jupyter Notebook through Visual 
 - Calculation of the Stefan–Boltzmann constant.
 - Comparison with the accepted physical constant.
 
-### Experiment 05: [Experiment Title to Be Added]
+### Experiment 05: Fermi–Dirac Distribution versus Temperature
 
-Details of this experiment will be added after completing the repository documentation.
-
-### Experiment 06: Statistical Distribution and Determination of Average, RMS and Most Probable Speed
+Study of the Fermi–Dirac distribution and average occupation number at different energy levels and temperatures.le Speed
 
 **Objective:** To generate a statistical distribution and calculate important statistical quantities.
 
@@ -131,7 +129,7 @@ To run these experiments locally, Python and Jupyter Notebook are required.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Statistical-Mechanics-Practicals.git
+git clone https://github.com/cosmosedu/Statistical-Mechanics-Practicals.git
 ```
 
 ### 2. Navigate to the Project Directory
